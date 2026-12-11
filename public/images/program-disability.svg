@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dsBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="65%" stop-color="#EFEAE1" />
+      <stop offset="100%" stop-color="#DCE8DF" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#dsBg)" />
+  <!-- Warm Geometric Circle Backdrop -->
+  <circle cx="450" cy="270" r="165" fill="#DD1367" opacity="0.1" />
+  <circle cx="450" cy="270" r="115" fill="#1D4E89" opacity="0.12" />
+  <!-- Ground & Accessible Ramp Pathway -->
+  <rect y="425" width="900" height="175" fill="#1B4332" />
+  <polygon points="80,425 460,340 820,340 820,425" fill="#EFEAE1" stroke="#1B4332" stroke-width="3" />
+  <line x1="120" y1="395" x2="465" y2="318" stroke="#1D4E89" stroke-width="5" stroke-linecap="round" />
+  <line x1="465" y1="318" x2="800" y2="318" stroke="#1D4E89" stroke-width="5" stroke-linecap="round" />
+  <!-- Inclusive Community Center & Collaborative Figures -->
+  <g transform="translate(320, 225)">
+    <circle cx="0" cy="0" r="26" fill="#1B4332" />
+    <path d="M-36 115 C-36 52, 36 52, 36 115 Z" fill="#2D6A4F" />
+  </g>
+  <g transform="translate(455, 220)">
+    <circle cx="0" cy="0" r="26" fill="#DD1367" />
+    <path d="M-32 95 C-32 45, 32 45, 32 95 Z" fill="#1D4E89" />
+    <circle cx="0" cy="105" r="28" fill="none" stroke="#1B4332" stroke-width="7" />
+  </g>
+  <g transform="translate(595, 225)">
+    <circle cx="0" cy="0" r="26" fill="#1D4E89" />
+    <path d="M-36 115 C-36 52, 36 52, 36 115 Z" fill="#A21942" />
+  </g>
+  <!-- Subtle Inclusive Growth Leaves -->
+  <g fill="#52B788" opacity="0.85">
+    <ellipse cx="145" cy="505" rx="30" ry="12" transform="rotate(-20 145 505)" />
+    <ellipse cx="755" cy="505" rx="30" ry="12" transform="rotate(20 755 505)" />
+  </g>
+</svg>

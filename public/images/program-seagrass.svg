@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sgWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3895B8" />
+      <stop offset="55%" stop-color="#1D4E89" />
+      <stop offset="100%" stop-color="#11324B" />
+    </linearGradient>
+    <linearGradient id="sgRay" x1="0.3" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#sgWater)" />
+  <!-- Sunbeams Underwater -->
+  <polygon points="180,0 320,0 520,600 280,600" fill="url(#sgRay)" />
+  <polygon points="480,0 600,0 790,600 600,600" fill="url(#sgRay)" />
+  <!-- Sandy Seabed -->
+  <path d="M0 515 Q260 490 540 522 T900 505 L900 600 L0 600 Z" fill="#C7B99D" opacity="0.7" />
+  <path d="M0 545 Q310 525 620 550 T900 538 L900 600 L0 600 Z" fill="#A6987B" opacity="0.85" />
+  <!-- Lush Seagrass Meadow (Padang Lamun) Blades -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M70 570 Q50 420 105 270" stroke="#2D6A4F" stroke-width="11" />
+    <path d="M125 575 Q145 430 110 295" stroke="#40916C" stroke-width="10" />
+    <path d="M175 568 Q155 410 215 245" stroke="#52B788" stroke-width="10" />
+    <path d="M230 575 Q265 440 245 310" stroke="#2D6A4F" stroke-width="12" />
+    <path d="M295 570 Q275 405 335 235" stroke="#40916C" stroke-width="11" />
+    <path d="M350 578 Q380 425 360 280" stroke="#52B788" stroke-width="9" />
+    <path d="M410 575 Q390 420 455 250" stroke="#2D6A4F" stroke-width="12" />
+    <path d="M470 580 Q505 435 480 295" stroke="#74C69D" stroke-width="9" />
+    <path d="M535 575 Q515 410 580 240" stroke="#40916C" stroke-width="11" />
+    <path d="M600 578 Q635 440 610 285" stroke="#2D6A4F" stroke-width="12" />
+    <path d="M665 572 Q645 420 710 260" stroke="#52B788" stroke-width="10" />
+    <path d="M725 576 Q755 430 735 300" stroke="#40916C" stroke-width="10" />
+    <path d="M785 570 Q765 415 830 255" stroke="#2D6A4F" stroke-width="11" />
+    <path d="M840 575 Q865 445 845 320" stroke="#74C69D" stroke-width="8" />
+  </g>
+  <!-- Small Coastal Fish Silhouettes -->
+  <g fill="#FAF7F2" opacity="0.72">
+    <path d="M280 205 Q302 192 325 205 Q302 218 280 205 M282 205 L268 195 L268 215 Z" />
+    <path d="M342 178 Q360 168 378 178 Q360 188 342 178 M344 178 L333 170 L333 186 Z" />
+    <path d="M590 220 Q610 209 630 220 Q610 231 590 220 M592 220 L580 211 L580 229 Z" />
+  </g>
+</svg>

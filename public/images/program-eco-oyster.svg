@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="eoSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7E6EC" />
+      <stop offset="100%" stop-color="#EFEAE1" />
+    </linearGradient>
+    <linearGradient id="eoWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A6D77" />
+      <stop offset="48%" stop-color="#1D4E89" />
+      <stop offset="100%" stop-color="#14324F" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="240" fill="url(#eoSky)" />
+  <rect y="230" width="900" height="370" fill="url(#eoWater)" />
+  <!-- Background Mangrove Edge -->
+  <path d="M0 245 C95 170, 210 175, 290 220 C365 182, 470 190, 530 232 C615 178, 760 172, 900 225 L900 258 L0 258 Z" fill="#1B4332" />
+  <!-- Sustainable Bamboo Eco-Oyster Racks Above & Below Waterline -->
+  <g stroke="#B08968" stroke-width="9" stroke-linecap="round">
+    <line x1="110" y1="215" x2="790" y2="215" />
+    <line x1="165" y1="185" x2="165" y2="560" stroke="#7F5539" stroke-width="11" />
+    <line x1="450" y1="185" x2="450" y2="560" stroke="#7F5539" stroke-width="11" />
+    <line x1="735" y1="185" x2="735" y2="560" stroke="#7F5539" stroke-width="11" />
+  </g>
+  <!-- Suspended Natural Oyster Lines -->
+  <g stroke="#FAF7F2" stroke-opacity="0.45" stroke-width="2">
+    <line x1="245" y1="215" x2="245" y2="505" />
+    <line x1="345" y1="215" x2="345" y2="515" />
+    <line x1="555" y1="215" x2="555" y2="505" />
+    <line x1="655" y1="215" x2="655" y2="515" />
+  </g>
+  <!-- Oyster Clusters Along Suspended Lines -->
+  <g fill="#E5DFD3" stroke="#1B4332" stroke-width="1.5" opacity="0.9">
+    <ellipse cx="245" cy="305" rx="22" ry="11" transform="rotate(-12 245 305)" />
+    <ellipse cx="242" cy="360" rx="26" ry="12" transform="rotate(8 242 360)" />
+    <ellipse cx="248" cy="418" rx="24" ry="11" transform="rotate(-15 248 418)" />
+    <ellipse cx="244" cy="472" rx="20" ry="10" transform="rotate(10 244 472)" />
+
+    <ellipse cx="345" cy="298" rx="24" ry="11" transform="rotate(14 345 298)" />
+    <ellipse cx="348" cy="356" rx="26" ry="13" transform="rotate(-9 348 356)" />
+    <ellipse cx="342" cy="416" rx="23" ry="11" transform="rotate(12 342 416)" />
+    <ellipse cx="346" cy="478" rx="21" ry="10" transform="rotate(-6 346 478)" />
+
+    <ellipse cx="555" cy="302" rx="23" ry="11" transform="rotate(-10 555 302)" />
+    <ellipse cx="552" cy="362" rx="25" ry="12" transform="rotate(12 552 362)" />
+    <ellipse cx="558" cy="422" rx="22" ry="11" transform="rotate(-8 558 422)" />
+
+    <ellipse cx="655" cy="310" rx="24" ry="12" transform="rotate(9 655 310)" />
+    <ellipse cx="652" cy="370" rx="25" ry="11" transform="rotate(-14 652 370)" />
+    <ellipse cx="658" cy="432" rx="22" ry="11" transform="rotate(11 658 432)" />
+  </g>
+  <!-- Water Surface Caustics -->
+  <g stroke="#FAF7F2" stroke-opacity="0.3" stroke-width="2" fill="none">
+    <path d="M0 246 Q150 238 300 248 T600 244 T900 250" />
+    <path d="M60 270 Q240 264 420 272 T840 268" stroke-opacity="0.18" />
+  </g>
+</svg>

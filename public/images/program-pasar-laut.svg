@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="plSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7E1D4" />
+      <stop offset="100%" stop-color="#D2E0DE" />
+    </linearGradient>
+    <linearGradient id="plSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D4E89" />
+      <stop offset="100%" stop-color="#14375C" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="310" fill="url(#plSky)" />
+  <circle cx="710" cy="115" r="68" fill="#FAF7F2" opacity="0.72" />
+  <!-- Coastal Harbor Sea -->
+  <rect y="280" width="900" height="320" fill="url(#plSea)" />
+  <!-- Traditional Wooden Pier & Coastal Market Canopy -->
+  <polygon points="80,255 450,155 820,255" fill="#1B4332" />
+  <rect x="130" y="255" width="16" height="150" fill="#1B4332" />
+  <rect x="442" y="255" width="16" height="150" fill="#1B4332" />
+  <rect x="754" y="255" width="16" height="150" fill="#1B4332" />
+  <rect x="70" y="385" width="760" height="24" fill="#8C6239" />
+  <!-- Woven Sustainable Catch Baskets -->
+  <g>
+    <path d="M175 385 L192 332 L278 332 L295 385 Z" fill="#C9A26B" stroke="#6F4C2A" stroke-width="2" />
+    <path d="M360 385 L378 326 L472 326 L490 385 Z" fill="#D4B07A" stroke="#6F4C2A" stroke-width="2" />
+    <path d="M555 385 L572 332 L658 332 L675 385 Z" fill="#C9A26B" stroke="#6F4C2A" stroke-width="2" />
+    <!-- Traceable Tag Badges -->
+    <rect x="215" y="346" width="40" height="16" rx="2" fill="#1D4E89" />
+    <rect x="405" y="340" width="40" height="16" rx="2" fill="#2D6A4F" />
+    <rect x="595" y="346" width="40" height="16" rx="2" fill="#BF8B2E" />
+  </g>
+  <!-- Small Traditional Fishing Boats in Background -->
+  <g fill="#FAF7F2" opacity="0.65">
+    <path d="M620 475 Q685 495 760 470 Q690 482 620 475 Z" />
+    <path d="M140 505 Q225 528 315 498 Q230 513 140 505 Z" />
+  </g>
+  <g stroke="#FAF7F2" stroke-opacity="0.2" stroke-width="2" fill="none">
+    <path d="M90 445 Q240 438 390 447 T760 442" />
+    <path d="M160 545 Q360 537 560 546 T840 542" />
+  </g>
+</svg>

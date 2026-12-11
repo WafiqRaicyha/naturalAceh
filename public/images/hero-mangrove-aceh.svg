@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#143326" />
+      <stop offset="38%" stop-color="#1E4D3A" />
+      <stop offset="68%" stop-color="#2D6A4F" />
+      <stop offset="100%" stop-color="#5B8E76" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.48" />
+      <stop offset="35%" stop-color="#E5D5B5" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2D6A4F" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#245341" />
+      <stop offset="45%" stop-color="#183C2E" />
+      <stop offset="100%" stop-color="#0F291F" />
+    </linearGradient>
+    <linearGradient id="waterShimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FAF7F2" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="canopyDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F513C" />
+      <stop offset="100%" stop-color="#0E281E" />
+    </linearGradient>
+    <linearGradient id="canopyMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F" />
+      <stop offset="100%" stop-color="#153729" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Morning Light -->
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <rect width="1600" height="900" fill="url(#sunGlow)" />
+
+  <!-- Subtle Topographic Contour Lines in Sky -->
+  <g fill="none" stroke="#FAF7F2" stroke-opacity="0.06" stroke-width="1.2">
+    <path d="M-40 150 Q 320 90, 740 165 T 1640 110" />
+    <path d="M-40 210 Q 360 150, 780 225 T 1640 170" />
+    <path d="M-40 270 Q 400 210, 820 285 T 1640 230" />
+  </g>
+
+  <!-- Distant Sumatran Coastal Hills -->
+  <path d="M0 500 L180 430 Q360 390 540 440 T980 410 Q1180 355 1380 405 L1600 375 L1600 560 L0 560 Z" fill="#183F30" opacity="0.65" />
+  <path d="M0 530 Q260 470 520 505 T1080 475 Q1340 435 1600 470 L1600 590 L0 590 Z" fill="#143427" opacity="0.82" />
+
+  <!-- Morning Estuary Mist Band -->
+  <rect y="485" width="1600" height="105" fill="url(#mist)" />
+
+  <!-- Brackish Estuary Water -->
+  <rect y="555" width="1600" height="345" fill="url(#water)" />
+
+  <!-- Water Sun Reflections (Right Two-Thirds) -->
+  <g opacity="0.85">
+    <ellipse cx="1180" cy="610" rx="220" ry="11" fill="url(#waterShimmer)" />
+    <ellipse cx="1160" cy="645" rx="280" ry="9" fill="url(#waterShimmer)" />
+    <ellipse cx="1130" cy="688" rx="310" ry="7" fill="url(#waterShimmer)" />
+    <ellipse cx="1100" cy="738" rx="260" ry="6" fill="url(#waterShimmer)" />
+    <ellipse cx="1050" cy="792" rx="190" ry="5" fill="url(#waterShimmer)" />
+  </g>
+
+  <!-- Midground Mangrove Islands (Right & Center-Right) -->
+  <g fill="url(#canopyMid)">
+    <path d="M840 562 C870 515, 920 500, 965 516 C1005 478, 1070 482, 1110 518 C1155 495, 1215 508, 1245 548 L1245 568 L840 568 Z" />
+    <path d="M1320 565 C1355 492, 1430 470, 1495 498 C1535 470, 1580 475, 1600 495 L1600 580 L1320 580 Z" />
+  </g>
+
+  <!-- Soft Left-Third Mangrove Framing (Safe behind Desktop Sidebar) -->
+  <g fill="url(#canopyDark)">
+    <path d="M-20 340 C75 305, 165 330, 225 385 C295 360, 385 388, 435 450 C485 435, 555 468, 580 545 L580 615 L-20 615 Z" />
+    <path d="M-20 465 C90 430, 210 450, 295 515 C365 495, 460 520, 515 585 L515 655 L-20 655 Z" fill="#102B20" />
+  </g>
+
+  <!-- Mangrove Prop Roots (Left & Far Right Foreground) -->
+  <g stroke="#0A1E16" stroke-linecap="round" fill="none">
+    <path d="M120 560 Q145 640 105 710" stroke-width="6" />
+    <path d="M150 565 Q190 635 215 715" stroke-width="5" />
+    <path d="M235 570 Q275 645 255 725" stroke-width="5" />
+    <path d="M270 570 Q320 640 355 720" stroke-width="4.5" />
+    <path d="M350 585 Q385 650 370 725" stroke-width="4" />
+    <path d="M390 590 Q435 645 455 715" stroke-width="3.5" />
+
+    <path d="M1410 568 Q1385 635 1355 705" stroke-width="4.5" />
+    <path d="M1460 568 Q1445 640 1465 712" stroke-width="5" />
+    <path d="M1520 572 Q1500 642 1480 718" stroke-width="5.5" />
+    <path d="M1555 575 Q1575 645 1590 715" stroke-width="5" />
+  </g>
+
+  <!-- Traditional Acehnese Wooden Boat in Right Luminous Channel -->
+  <g transform="translate(1070, 622)">
+    <!-- Soft Water Reflection -->
+    <ellipse cx="95" cy="36" rx="108" ry="8" fill="#0B1F17" opacity="0.55" />
+    <!-- Hull -->
+    <path d="M0 16 Q32 32 104 32 Q168 32 198 10 Q168 20 104 21 Q38 21 0 16 Z" fill="#0E241B" />
+    <path d="M8 14 Q98 20 192 9 L196 12 Q100 23 5 17 Z" fill="#C9B79C" opacity="0.55" />
+    <!-- Coastal Steward Silhouette -->
+    <path d="M128 15 L133 -8 Q138 -15 144 -9 L147 16 Z" fill="#0D2219" />
+    <circle cx="138" cy="-18" r="6" fill="#0D2219" />
+    <!-- Bamboo Pole / Oar -->
+    <line x1="133" y1="-2" x2="108" y2="34" stroke="#163529" stroke-width="2.5" />
+  </g>
+
+  <!-- Subtle Coastal Birds in Morning Sky -->
+  <g fill="none" stroke="#FAF7F2" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round">
+    <path d="M1085 268 Q1095 258 1105 266 Q1115 258 1125 268" />
+    <path d="M1148 242 Q1156 234 1164 240 Q1172 234 1180 242" />
+    <path d="M1210 282 Q1217 275 1224 281 Q1231 275 1238 282" />
+  </g>
+
+  <!-- Gentle Water Ripples -->
+  <g stroke="#FAF7F2" stroke-opacity="0.12" stroke-width="1.2" fill="none">
+    <path d="M560 660 Q680 655 810 662" />
+    <path d="M620 715 Q770 708 920 716" />
+    <path d="M740 778 Q910 772 1080 780" />
+    <path d="M480 830 Q650 824 840 832" />
+  </g>
+</svg>

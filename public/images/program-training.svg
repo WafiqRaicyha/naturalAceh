@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="trBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="65%" stop-color="#EFEAE1" />
+      <stop offset="100%" stop-color="#DCE8DF" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#trBg)" />
+  <rect y="425" width="900" height="175" fill="#1B4332" />
+  <!-- Workshop Presentation Board -->
+  <g transform="translate(150, 115)">
+    <rect x="0" y="0" width="360" height="230" rx="4" fill="#FFFFFF" stroke="#1B4332" stroke-width="4" />
+    <line x1="85" y1="230" x2="55" y2="310" stroke="#1B4332" stroke-width="7" />
+    <line x1="275" y1="230" x2="305" y2="310" stroke="#1B4332" stroke-width="7" />
+    <!-- Diagram Nodes on Board -->
+    <circle cx="95" cy="95" r="28" fill="#C5192D" opacity="0.88" />
+    <circle cx="185" cy="145" r="28" fill="#A21942" opacity="0.88" />
+    <circle cx="275" cy="88" r="28" fill="#19486A" opacity="0.88" />
+    <line x1="120" y1="110" x2="160" y2="132" stroke="#1B4332" stroke-width="4" />
+    <line x1="210" y1="130" x2="250" y2="104" stroke="#1B4332" stroke-width="4" />
+    <line x1="45" y1="185" x2="315" y2="185" stroke="#64748B" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <!-- Workshop Participants -->
+  <g transform="translate(610, 260)">
+    <circle cx="0" cy="0" r="28" fill="#1B4332" />
+    <path d="M-40 165 C-40 78, 40 78, 40 165 Z" fill="#1D4E89" />
+  </g>
+  <g transform="translate(725, 275)">
+    <circle cx="0" cy="0" r="27" fill="#2D6A4F" />
+    <path d="M-38 150 C-38 72, 38 72, 38 150 Z" fill="#A21942" />
+  </g>
+  <g transform="translate(505, 285)">
+    <circle cx="0" cy="0" r="25" fill="#19486A" />
+    <path d="M-34 140 C-34 68, 34 68, 34 140 Z" fill="#2D6A4F" />
+  </g>
+</svg>

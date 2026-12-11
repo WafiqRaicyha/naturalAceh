@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2EAE0" />
+      <stop offset="55%" stop-color="#E4DDD2" />
+      <stop offset="100%" stop-color="#CFDCD2" />
+    </linearGradient>
+    <linearGradient id="wwWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F" />
+      <stop offset="100%" stop-color="#1B4332" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#wwBg)" />
+  <!-- Warm Coastal Sun -->
+  <circle cx="195" cy="135" r="88" fill="#FAF7F2" opacity="0.72" />
+  <!-- Estuary & Mangrove Horizon -->
+  <path d="M0 320 Q190 275 375 305 T900 288 L900 385 L0 385 Z" fill="#2D6A4F" opacity="0.75" />
+  <rect y="360" width="900" height="240" fill="url(#wwWater)" />
+  <!-- Wooden Nursery Bench / Bamboo Platform -->
+  <rect x="80" y="420" width="740" height="22" rx="2" fill="#8C6239" />
+  <rect x="130" y="442" width="16" height="158" fill="#6F4C2A" />
+  <rect x="442" y="442" width="16" height="158" fill="#6F4C2A" />
+  <rect x="754" y="442" width="16" height="158" fill="#6F4C2A" />
+  <!-- Potted Mangrove Nursery Seedlings -->
+  <g transform="translate(150, 368)">
+    <g transform="translate(0,0)"><path d="M0 52 L6 26 L38 26 L44 52 Z" fill="#2C3E35" /><line x1="22" y1="26" x2="22" y2="-16" stroke="#52B788" stroke-width="4" /><ellipse cx="12" cy="-14" rx="12" ry="5.5" transform="rotate(-25 12 -14)" fill="#74C69D" /><ellipse cx="32" cy="-14" rx="12" ry="5.5" transform="rotate(25 32 -14)" fill="#40916C" /></g>
+    <g transform="translate(82,0)"><path d="M0 52 L6 26 L38 26 L44 52 Z" fill="#2C3E35" /><line x1="22" y1="26" x2="22" y2="-22" stroke="#52B788" stroke-width="4" /><ellipse cx="11" cy="-20" rx="13" ry="6" transform="rotate(-28 11 -20)" fill="#74C69D" /><ellipse cx="33" cy="-20" rx="13" ry="6" transform="rotate(28 33 -20)" fill="#40916C" /></g>
+    <g transform="translate(164,0)"><path d="M0 52 L6 26 L38 26 L44 52 Z" fill="#2C3E35" /><line x1="22" y1="26" x2="22" y2="-18" stroke="#52B788" stroke-width="4" /><ellipse cx="12" cy="-16" rx="12" ry="5.5" transform="rotate(-25 12 -16)" fill="#74C69D" /><ellipse cx="32" cy="-16" rx="12" ry="5.5" transform="rotate(25 32 -16)" fill="#40916C" /></g>
+    <g transform="translate(388,0)"><path d="M0 52 L6 26 L38 26 L44 52 Z" fill="#2C3E35" /><line x1="22" y1="26" x2="22" y2="-20" stroke="#52B788" stroke-width="4" /><ellipse cx="12" cy="-18" rx="12" ry="5.5" transform="rotate(-25 12 -18)" fill="#74C69D" /><ellipse cx="32" cy="-18" rx="12" ry="5.5" transform="rotate(25 32 -18)" fill="#40916C" /></g>
+    <g transform="translate(470,0)"><path d="M0 52 L6 26 L38 26 L44 52 Z" fill="#2C3E35" /><line x1="22" y1="26" x2="22" y2="-16" stroke="#52B788" stroke-width="4" /><ellipse cx="12" cy="-14" rx="12" ry="5.5" transform="rotate(-25 12 -14)" fill="#74C69D" /><ellipse cx="32" cy="-14" rx="12" ry="5.5" transform="rotate(25 32 -14)" fill="#40916C" /></g>
+    <g transform="translate(552,0)"><path d="M0 52 L6 26 L38 26 L44 52 Z" fill="#2C3E35" /><line x1="22" y1="26" x2="22" y2="-22" stroke="#52B788" stroke-width="4" /><ellipse cx="12" cy="-20" rx="13" ry="6" transform="rotate(-26 12 -20)" fill="#74C69D" /><ellipse cx="32" cy="-20" rx="13" ry="6" transform="rotate(26 32 -20)" fill="#40916C" /></g>
+  </g>
+  <!-- Silhouettes of Women Wetland Stewards Collaborating -->
+  <g fill="#1B4332">
+    <circle cx="445" cy="215" r="28" fill="#1B4332" />
+    <path d="M402 275 C405 242, 485 242, 488 275 L502 420 L388 420 Z" fill="#1B4332" />
+    <path d="M417 215 C417 185, 473 185, 473 215 C473 238, 464 252, 445 256 C426 252, 417 238, 417 215 Z" fill="#B64B32" opacity="0.88" />
+    <circle cx="538" cy="228" r="25" />
+    <path d="M500 282 C504 254, 572 254, 576 282 L588 420 L488 420 Z" fill="#245341" />
+    <path d="M513 228 C513 202, 563 202, 563 228 C563 248, 554 260, 538 264 C522 260, 513 248, 513 228 Z" fill="#1D4E89" opacity="0.86" />
+  </g>
+</svg>

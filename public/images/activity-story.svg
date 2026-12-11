@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="asBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B4332" />
+      <stop offset="65%" stop-color="#2D6A4F" />
+      <stop offset="100%" stop-color="#52796F" />
+    </linearGradient>
+    <radialGradient id="asGlow" cx="65%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#asBg)" />
+  <rect width="900" height="600" fill="url(#asGlow)" />
+  <!-- Organic Wetland Silhouettes -->
+  <path d="M0 440 Q210 385 450 435 T900 410 L900 600 L0 600 Z" fill="#122E22" />
+  <!-- Editorial Stylized Mangrove Propagule Held Upward -->
+  <g transform="translate(450, 315)">
+    <circle cx="0" cy="-25" r="145" fill="#FAF7F2" fill-opacity="0.08" />
+    <circle cx="0" cy="-25" r="95" fill="#FAF7F2" fill-opacity="0.1" />
+    <!-- Stem -->
+    <path d="M0 190 L0 -85" stroke="#D8E2DC" stroke-width="11" stroke-linecap="round" />
+    <!-- Leaves -->
+    <path d="M0 -45 C-65 -72, -98 -125, -75 -168 C-28 -155, -2 -102, 0 -45 Z" fill="#74C69D" />
+    <path d="M0 -45 C65 -72, 98 -125, 75 -168 C28 -155, 2 -102, 0 -45 Z" fill="#52B788" />
+    <path d="M0 -82 C-28 -145, -18 -205, 0 -235 C18 -205, 28 -145, 0 -82 Z" fill="#95D5B2" />
+    <!-- Subtle Cupped Hands Symbolizing Community Stewardship -->
+    <path d="M-85 115 Q-45 162 0 165 Q45 162 85 115 Q52 192 0 196 Q-52 192 -85 115 Z" fill="#FAF7F2" opacity="0.88" />
+  </g>
+</svg>

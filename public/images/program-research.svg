@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="rsSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F0FA" />
+      <stop offset="55%" stop-color="#FAF7F2" />
+      <stop offset="100%" stop-color="#DCE8DF" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#rsSky)" />
+  <!-- Coastal Estuarine Water -->
+  <rect y="395" width="900" height="205" fill="#19486A" />
+  <path d="M0 440 Q260 420 520 446 T900 434 L900 600 L0 600 Z" fill="#0A97D9" opacity="0.28" />
+  <!-- Mangrove Landscape -->
+  <path d="M0 350 C95 295, 195 300, 275 335 C375 285, 480 295, 580 340 C690 295, 800 305, 900 340 L900 395 L0 395 Z" fill="#2D6A4F" opacity="0.85" />
+  <!-- Research Clipboard & Data Chart Card -->
+  <g transform="translate(220, 125)">
+    <rect x="0" y="0" width="230" height="285" rx="4" fill="#FFFFFF" stroke="#1B4332" stroke-width="3.5" />
+    <rect x="75" y="-14" width="80" height="28" rx="3" fill="#19486A" />
+    <!-- Chart Bars inside Clipboard -->
+    <rect x="34" y="135" width="26" height="75" fill="#0A97D9" />
+    <rect x="76" y="102" width="26" height="108" fill="#2D6A4F" />
+    <rect x="118" y="72" width="26" height="138" fill="#1D4E89" />
+    <rect x="160" y="88" width="26" height="122" fill="#56C02B" />
+    <line x1="28" y1="212" x2="198" y2="212" stroke="#1B4332" stroke-width="3" />
+    <line x1="34" y1="42" x2="165" y2="42" stroke="#1B4332" stroke-width="4" stroke-linecap="round" />
+    <line x1="34" y1="240" x2="180" y2="240" stroke="#64748B" stroke-width="3" stroke-linecap="round" />
+    <line x1="34" y1="258" x2="145" y2="258" stroke="#64748B" stroke-width="3" stroke-linecap="round" />
+  </g>
+  <!-- Magnifying / Sampling Lens -->
+  <g transform="translate(565, 225)">
+    <circle cx="0" cy="0" r="82" fill="#FAF7F2" fill-opacity="0.82" stroke="#19486A" stroke-width="10" />
+    <path d="M-38 14 Q-10 -26 24 0 T44 -14" fill="none" stroke="#2D6A4F" stroke-width="6" stroke-linecap="round" />
+    <circle cx="-16" cy="-14" r="8" fill="#0A97D9" />
+    <circle cx="20" cy="8" r="8" fill="#56C02B" />
+    <line x1="58" y1="58" x2="122" y2="122" stroke="#1B4332" stroke-width="14" stroke-linecap="round" />
+  </g>
+</svg>
